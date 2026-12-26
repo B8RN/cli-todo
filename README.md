@@ -22,7 +22,9 @@ Pydantic, SQLAlchemy, pytest, mypy, сложная слоистая архите
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Если вы это читаете - вспомните историю, и что такое промышленная революция в начале двадцатого века. Как 100 человек, производящие хлопок, были заменены одним станком, и какой бунт эти люди подняли. Но это же не означало, что не нужны были мастера, которые умели делать качественный хлопок, наоборот они стале ценее, засчет своих знаний! Однако, от них требовали и прикладных навыков. Понимать, как работает сама машина производящая хлопок, и как ее настроить, чтобы добиться того качества, которое воспроизводил человек или даже лучше. 
+Если вы это читаете - вспомните историю, и что такое промышленная революция в начале двадцатого века. Как 100 человек, производящие хлопок, были заменены одним станком, и какой бунт эти люди подняли. 
+
+Но это же не означало, что не нужны были мастера, которые умели делать качественный хлопок, наоборот они стале ценее, засчет своих знаний! Однако, от них требовали и прикладных навыков. Понимать, как работает сама машина производящая хлопок, и как ее настроить, чтобы добиться того качества, которое воспроизводил человек или даже лучше. 
 
 В итоге, человек, который умел руками делать качественный хлопок, и который был готов адаптироваться под новые реалии, то есть - изучать устройство машины, как она работает и какие параметры влияют на качество - опережал всех тех, кто поддался панике. Выживал тот, кто понимал, что нужно адаптироваться. 
 
@@ -38,8 +40,11 @@ Pydantic, SQLAlchemy, pytest, mypy, complex layered architecture divided into 11
 
 This is an educational project, with the help of which I analyze all the required topics and libraries, as well as the foundation to move directly to FastApi and Backend -> AI Enginering. I believe that it is very important to lay the foundation - the ability to assemble a scalable project in a couple of minutes, immediately understand what, where, what to connect to, and not study in a vacuum some topics that are asked during interviews, talk about them and receive an offer, covering all your knowledge gaps in the AI ​​workplace, and simply being a skin lining. I just want to be professional. 
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-If you are reading this, remember history and what the industrial revolution was at the beginning of the twentieth century. How 100 people producing cotton were replaced by one machine, and what a riot these people caused. But this did not mean that craftsmen who knew how to make high-quality cotton were not needed; on the contrary, they became more valuable due to their knowledge! However, they were also required to have applied skills. Understand how the cotton-producing machine itself works, and how to set it up to achieve the same quality as a human being, or even better. 
+If you are reading this, remember history and what the industrial revolution was at the beginning of the twentieth century. How 100 people producing cotton were replaced by one machine, and what a riot these people caused.
+
+But this did not mean that craftsmen who knew how to make high-quality cotton were not needed; on the contrary, they became more valuable due to their knowledge! However, they were also required to have applied skills. Understand how the cotton-producing machine itself works, and how to set it up to achieve the same quality as a human being, or even better. 
 
 As a result, a person who knew how to make high-quality cotton with his hands, and who was ready to adapt to new realities, that is, to study the structure of the machine, how it works and what parameters affect quality, was ahead of all those who succumbed to panic. Those who understood that they needed to adapt survived. 
 
