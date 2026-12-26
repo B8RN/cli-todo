@@ -18,7 +18,11 @@
 
 Pydantic, SQLAlchemy, pytest, mypy, сложная слоистая архитектура, разделенная на 11 файлов. Репозитории, сервис, валидация в ToDo CLI приложении. Да, это избыточно, но на это есть причины.
 
-Это учебный проект, при помощи которого я разбираю все требующиеся темы и библиотеки, а так же фундамент, чтобы перейти непосредственно к FastApi и Backend -> AI Enginering. Я считаю, что очень важно заложить фундамент - умение за пару минут собрать маштабируемый проект, сразу понимать, что, куда, к чему подключать, а не изучать в вакуме какие-то темы, которые спрашивают на собеседованиях, рассказывать о них и получать оффер, закрывая все свои недостатки знаний на рабочем месте AI, и просто являтся кожаной прокладкой. Я просто хочу быть профессионалом. 
+Это учебный проект, при помощи которого я разбираю все требующиеся темы и библиотеки, а так же фундамент, чтобы перейти непосредственно к FastApi и Backend -> AI Enginering. 
+
+Я считаю, что очень важно заложить фундамент - умение за пару минут собрать маштабируемый проект, сразу понимать, что, куда, к чему подключать, а не изучать в вакуме какие-то темы, которые спрашивают на собеседованиях, рассказывать о них и получать оффер, закрывая все свои недостатки знаний на рабочем месте AI, и просто являтся кожаной прокладкой. 
+
+Я просто хочу быть профессионалом. 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -33,12 +37,16 @@ Pydantic, SQLAlchemy, pytest, mypy, сложная слоистая архите
 Я думаю, что в ближайшем будущеем сильнее всего будет цениться человек-полимат. 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
+>[!NOTE]
 I know your first question in your head when looking at this is - why?! 
 
 Pydantic, SQLAlchemy, pytest, mypy, complex layered architecture divided into 11 files. Repositories, service, validation in the ToDo CLI application. Yes, it's redundant, but there are reasons for it.
 
-This is an educational project, with the help of which I analyze all the required topics and libraries, as well as the foundation to move directly to FastApi and Backend -> AI Enginering. I believe that it is very important to lay the foundation - the ability to assemble a scalable project in a couple of minutes, immediately understand what, where, what to connect to, and not study in a vacuum some topics that are asked during interviews, talk about them and receive an offer, covering all your knowledge gaps in the AI ​​workplace, and simply being a skin lining. I just want to be professional. 
+This is an educational project, with the help of which I analyze all the required topics and libraries, as well as the foundation to move directly to FastApi and Backend -> AI Enginering. 
+
+I believe that it is very important to lay the foundation - the ability to assemble a scalable project in a couple of minutes, immediately understand what, where, what to connect to, and not study in a vacuum some topics that are asked during interviews, talk about them and receive an offer, covering all your knowledge gaps in the AI ​​workplace, and simply being a skin lining. 
+
+I just want to be professional. 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
